@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sat Mar 15 01:51:57 2025
+# Process ID: 24424
+# Current directory: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/ASSR_100_synth_1
+# Command line: vivado.exe -log ASSR_100.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ASSR_100.tcl
+# Log file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/ASSR_100_synth_1/ASSR_100.vds
+# Journal file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/ASSR_100_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ASSR_100.tcl -notrace

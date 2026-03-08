@@ -1,0 +1,2 @@
+ASSR_100.v,verilog,xil_defaultlib,../../../../graduation_project.srcs/sources_1/ip/ASSR_100/sim/ASSR_100.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

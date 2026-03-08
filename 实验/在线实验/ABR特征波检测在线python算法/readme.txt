@@ -1,0 +1,3 @@
+Overlay来实现数据的叠加，在叠加时会有界面弹出，有保存图片按钮，可以保存图片以及对应数据。
+
+ABR_Characteristic_wave_test将保存的数据传输到FPGA中等待接收结果，会将结果plot出来。

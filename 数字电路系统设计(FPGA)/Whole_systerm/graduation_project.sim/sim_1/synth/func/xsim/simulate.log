@@ -1,0 +1,53 @@
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Error: [Unisim RAMB18E2-11] Memory Collision at time 4510.001 ns.
+A simultaneous WRITE on port B (0000) and READ on port A (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_fir_ram_0.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.WIDE_PRIM18.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89820.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89820.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89830.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89830.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89840.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89840.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89850.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89850.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89860.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89860.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89870.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89870.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89880.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 89880.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 92690.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[0].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 
+Error: [Unisim RAMB36E2-5] Memory Collision at time 92690.001 ns.
+A simultaneous WRITE on port A (0000) and a READ on port B (0000) occured.
+The WRITE was successful but the READ may be corrupted. Instance: top_with_test_tb.u_top_with_test.u_top_0.u_activation_ram.U0.inst_blk_mem_gen.\gnbram.gnativebmg.native_blk_mem_gen .\valid.cstr .\ramloop[4].ram.r .\prim_noinit.ram .\DEVICE_8SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram 

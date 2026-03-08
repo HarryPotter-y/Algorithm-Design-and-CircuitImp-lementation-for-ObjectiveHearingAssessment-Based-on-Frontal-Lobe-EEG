@@ -1,0 +1,387 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Thu May  8 18:21:30 2025
+| Host         : YF running 64-bit major release  (build 9200)
+| Command      : report_methodology -file top_with_test_methodology_drc_routed.rpt -pb top_with_test_methodology_drc_routed.pb -rpx top_with_test_methodology_drc_routed.rpx
+| Design       : top_with_test
+| Device       : xczu9eg-ffvb1156-2-i
+| Speed File   : -2
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 67
++-----------+------------------+--------------------------------------------------------+------------+
+| Rule      | Severity         | Description                                            | Violations |
++-----------+------------------+--------------------------------------------------------+------------+
+| TIMING-14 | Critical Warning | LUT on the clock tree                                  | 7          |
+| DPIR-2    | Warning          | Asynchronous driver check                              | 14         |
+| LUTAR-1   | Warning          | LUT drives async reset alert                           | 1          |
+| SYNTH-10  | Warning          | Wide multiplier                                        | 8          |
+| TIMING-20 | Warning          | Non-clocked latch                                      | 35         |
+| XDCC-1    | Warning          | Scoped Clock constraint overwritten with the same name | 1          |
+| XDCC-7    | Warning          | Scoped Clock constraint overwritten on the same source | 1          |
++-----------+------------------+--------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-14#1 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_average_ram_1_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#2 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_rom_array/u_dft_38hz_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#3 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_rom_array/u_dft_40hz_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#4 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_rom_array/u_dft_42hz_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#5 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_rom_array/u_fir_38_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#6 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_rom_array/u_fir_abr_pre_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#7 Critical Warning
+LUT on the clock tree  
+The LUT u_top_0/u_rom_array/u_rom_weight_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+DPIR-2#1 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[1] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#2 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[2] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#3 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[3] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#4 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[4] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#5 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[5] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#6 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[6] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#7 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/A[7] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#8 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[1] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#9 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[2] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#10 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[3] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#11 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[5] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#12 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[6] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#13 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[8] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPIR-2#14 Warning
+Asynchronous driver check  
+DSP u_top_0/average_num_10 input pin u_top_0/average_num_10/C[9] is connected to registers with an asynchronous reset. This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell u_top_0/u_sync_async_reset/fir_ram_2_dina_reg[31]_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_top_0/fir_ram_2_addra_reg[0]/CLR, u_top_0/fir_ram_2_addra_reg[1]/CLR,
+u_top_0/fir_ram_2_addra_reg[2]/CLR, u_top_0/fir_ram_2_addra_reg[3]/CLR,
+u_top_0/fir_ram_2_addra_reg[4]/CLR, u_top_0/fir_ram_2_addra_reg[5]/CLR,
+u_top_0/fir_ram_2_addra_reg[6]/CLR, u_top_0/fir_ram_2_addra_reg[7]/CLR,
+u_top_0/fir_ram_2_addra_reg[8]/CLR, u_top_0/fir_ram_2_dina_reg[0]/CLR,
+u_top_0/fir_ram_2_dina_reg[10]/CLR, u_top_0/fir_ram_2_dina_reg[11]/CLR,
+u_top_0/fir_ram_2_dina_reg[12]/CLR, u_top_0/fir_ram_2_dina_reg[13]/CLR,
+u_top_0/fir_ram_2_dina_reg[14]/CLR (the first 15 of 26 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+SYNTH-10#1 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1 of size 15x18, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#2 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__0 of size 15x15, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#3 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__1 of size 18x18, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#4 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__2 of size 18x15, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#5 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__3 of size 15x18, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#6 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__4 of size 15x15, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#7 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__5 of size 18x18, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#8 Warning
+Wide multiplier  
+Detected multiplier at u_top_0/u_ASSR/u_DFT/last_dft1__6 of size 18x15, it is decomposed from a wide multipler into 4 DSP blocks.
+Related violations: <none>
+
+TIMING-20#1 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[0] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#2 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[1] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#3 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[2] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#4 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[3] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#5 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[4] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#6 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[5] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#7 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[6] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#8 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[7] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#9 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_1_addrb_reg[8] cannot be properly analyzed as its control pin u_top_0/fir_ram_1_addrb_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#10 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[0] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#11 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[1] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#12 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[2] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#13 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[3] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#14 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[4] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#15 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[5] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#16 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[6] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#17 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[7] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#18 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_addra_reg[8] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_addra_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#19 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[0] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#20 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[10] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[10]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#21 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[11] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[11]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#22 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[12] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[12]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#23 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[13] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[13]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#24 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[14] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[14]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#25 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[1] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#26 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[2] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#27 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[31] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[31]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#28 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[3] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#29 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[4] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#30 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[5] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#31 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[6] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#32 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[7] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#33 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[8] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[8]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#34 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_dina_reg[9] cannot be properly analyzed as its control pin u_top_0/fir_ram_2_dina_reg[9]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#35 Warning
+Non-clocked latch  
+The latch u_top_0/fir_ram_2_wea_reg cannot be properly analyzed as its control pin u_top_0/fir_ram_2_wea_reg/G is not reached by a timing clock
+Related violations: <none>
+
+XDCC-1#1 Warning
+Scoped Clock constraint overwritten with the same name  
+A new clock constraint create_clock overrides a previous scoped clock constraint with the same name. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 5.000 -name clk_in1_p -waveform {0.000 2.500} [get_ports clk_in1_p] (Source: D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/constrs_1/new/top.xdc (Line: 3))
+Previous: create_clock -period 5.000 [get_ports clk_in1_p] (Source: d:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/clk_1/clk_1.xdc (Line: 56))
+Related violations: <none>
+
+XDCC-7#1 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 5.000 -name clk_in1_p -waveform {0.000 2.500} [get_ports clk_in1_p] (Source: D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/constrs_1/new/top.xdc (Line: 3))
+Previous: create_clock -period 5.000 [get_ports clk_in1_p] (Source: d:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/clk_1/clk_1.xdc (Line: 56))
+Related violations: <none>
+
+

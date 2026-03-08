@@ -1,0 +1,16 @@
+onbreak {quit -f}
+onerror {quit -f}
+
+vsim -lib xil_defaultlib buffer1_data_rename_15_dB_opt
+
+do {wave.do}
+
+view wave
+view structure
+view signals
+
+do {buffer1_data_rename_15_dB.udo}
+
+run -all
+
+quit -force

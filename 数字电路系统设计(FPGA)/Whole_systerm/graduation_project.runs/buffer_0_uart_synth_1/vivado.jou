@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sun Mar 16 21:21:17 2025
+# Process ID: 24904
+# Current directory: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/buffer_0_uart_synth_1
+# Command line: vivado.exe -log buffer_0_uart.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source buffer_0_uart.tcl
+# Log file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/buffer_0_uart_synth_1/buffer_0_uart.vds
+# Journal file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/buffer_0_uart_synth_1\vivado.jou
+#-----------------------------------------------------------
+source buffer_0_uart.tcl -notrace

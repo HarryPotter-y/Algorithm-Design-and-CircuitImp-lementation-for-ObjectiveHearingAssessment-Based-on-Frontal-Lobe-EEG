@@ -1,0 +1,6 @@
+verilog xil_defaultlib  \
+"../../../../graduation_project.srcs/sources_1/ip/sin_44/sim/sin_44.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

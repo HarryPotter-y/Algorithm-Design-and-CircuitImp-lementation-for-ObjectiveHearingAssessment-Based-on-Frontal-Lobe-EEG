@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sun Apr  6 22:47:07 2025
+# Process ID: 18124
+# Current directory: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/U_NET_DATA_synth_1
+# Command line: vivado.exe -log U_NET_DATA.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source U_NET_DATA.tcl
+# Log file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/U_NET_DATA_synth_1/U_NET_DATA.vds
+# Journal file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/U_NET_DATA_synth_1\vivado.jou
+#-----------------------------------------------------------
+source U_NET_DATA.tcl -notrace

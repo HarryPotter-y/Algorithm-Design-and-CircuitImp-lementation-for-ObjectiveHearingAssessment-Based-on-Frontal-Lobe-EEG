@@ -1,0 +1,234 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Thu May  8 18:20:09 2025
+| Host         : YF running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_with_test_control_sets_placed.rpt
+| Design       : top_with_test
+| Device       : xczu9eg
+------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   156 |
+|    Minimum number of control sets                        |   156 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   213 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   156 |
+| >= 0 to < 4        |    48 |
+| >= 4 to < 6        |    16 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |    23 |
+| >= 10 to < 12      |     2 |
+| >= 12 to < 14      |    24 |
+| >= 14 to < 16      |    11 |
+| >= 16              |    30 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              26 |           17 |
+| No           | No                    | Yes                    |              70 |           33 |
+| No           | Yes                   | No                     |             139 |           83 |
+| Yes          | No                    | No                     |              19 |           11 |
+| Yes          | No                    | Yes                    |             165 |           40 |
+| Yes          | Yes                   | No                     |            1424 |          367 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------------------------+---------------------------------------------------------------------------------------+-------------------------------------------------------+------------------+----------------+--------------+
+|               Clock Signal              |                                     Enable Signal                                     |                    Set/Reset Signal                   | Slice Load Count | Bel Load Count | Bels / Slice |
++-----------------------------------------+---------------------------------------------------------------------------------------+-------------------------------------------------------+------------------+----------------+--------------+
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/Real_Imaginary_index_reg_0                                     | u_top_0/u_sync_async_reset/RSTB                       |                1 |              1 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/PE_control_0_state_mode_2_reg[1][0]                              | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | uart_tx_inst/FSM_sequential_state_mode_2_reg[2][0]                                    | reset_n_IBUF_inst/O                                   |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/E[0]                                                             | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/RSTB                       |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_void_conv/state[1]_i_2__1_n_0                                         | u_top_0/u_sync_async_reset/rst_nr2_reg_55             |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_sigmoid/FSM_sequential_state[1]_i_2__2_n_0                            | u_top_0/u_sync_async_reset/SR[0]                      |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/state[1]_i_2__4_n_0                                                 | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/FIR_filter_state_mode_2_cnt_reg[0][0]                               | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_59             |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_peak/FSM_sequential_state[1]_i_2__1_n_0                          | u_top_0/u_sync_async_reset/rst_nr2_reg_14             |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_minmax_16bit_signed/state[1]_i_2__5_n_0                                     | u_top_0/u_sync_async_reset/rst_nr2_reg_18[0]          |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/SR[0]                      |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/dft_state_reg[1][0]                                              | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/finish_reg_7[0]                                                     | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_18[0]          |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/state[1]_i_2__2_n_0                                              | u_top_0/u_sync_async_reset/rst_nr2_reg_16             |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/upsample_rst_n_crl_reg[0]  |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/FIR_filter_finish_pre_reg_1[0]                                   | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/state[1]_i_2_n_0                                                 | u_top_0/u_sync_async_reset/conv_rst_n_crl_reg[0]      |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/state[1]_i_2__0_n_0                                           | u_top_0/u_sync_async_reset/RSTA                       |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_relu/ABR_state_reg[1]                                                 | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/average_state_mode_2_reg[0]_0[0]                                    | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_relu/FSM_sequential_state[1]_i_2__0_n_0                               | u_top_0/u_sync_async_reset/rst_nr2_reg_13[0]          |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_self_check/FSM_sequential_state[1]_i_1__1_n_0                         |                                                       |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/padding_cnt[1]_i_1_n_0                                           | u_top_0/u_sync_async_reset/conv_rst_n_crl_reg[0]      |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/state[1]_i_2__3_n_0                                             | u_top_0/u_sync_async_reset/corr_rst_n_crl_reg[0]      |                2 |              2 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/finish_reg_1[0]                                                 | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              2 |         2.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                3 |              3 |         1.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_55             |                3 |              3 |         1.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/conv_rst_n_crl_reg[0]      |                3 |              3 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/len_of_num_o[2]_i_1_n_0                                          | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/FSM_sequential_state[2]_i_2__0_n_0                 | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/FSM_sequential_state[2]_i_2_n_0                                | u_top_0/u_sync_async_reset/RSTB                       |                3 |              3 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/FSM_sequential_state_mode_3_4_5_reg[0][0]                           | reset_n_IBUF_inst/O                                   |                1 |              3 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/FSM_sequential_state_mode_2_reg[2][0]                               | reset_n_IBUF_inst/O                                   |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_upsample/FSM_sequential_state[2]_i_2__2_n_0                           | u_top_0/u_sync_async_reset/upsample_rst_n_crl_reg[0]  |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_upsample/ABR_state_reg[1]_1                                           |                                                       |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_relu/ABR_state_reg[4]_1                                               |                                                       |                1 |              3 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_max_pooling/FSM_sequential_state[2]_i_2__1_n_0                        | u_top_0/u_sync_async_reset/rst_nr2_reg_0              |                3 |              3 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_void_conv/padding_cnt[2]_i_1_n_0                                      | u_top_0/u_sync_async_reset/rst_nr2_reg_55             |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_16             |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | uart_tx_inst/bit_cnt                                                                  | reset_n_IBUF_inst/O                                   |                1 |              3 |         3.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/bit_cnt                                                                  | reset_n_IBUF_inst/O                                   |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/len_of_num_o[2]_i_1__3_n_0                                      | u_top_0/u_sync_async_reset/corr_rst_n_crl_reg[0]      |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    | uart_tx_inst/E[0]                                                                     | reset_n_IBUF_inst/O                                   |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/RSTA                       |                2 |              3 |         1.50 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_14             |                3 |              3 |         1.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/rst_nr2_reg_0                                                 | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |              4 |         2.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                2 |              4 |         2.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[1]_0[0]                                  | reset_n_IBUF_inst/O                                   |                2 |              4 |         2.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[0][0]                                    | reset_n_IBUF_inst/O                                   |                3 |              4 |         1.33 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Peak_choice/FSM_onehot_state[3]_i_2_n_0                               | u_top_0/u_sync_async_reset/rst_nr2_reg_15[0]          |                1 |              4 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_max_pooling/CEB2                                                      |                                                       |                2 |              4 |         2.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[0]_0[0]                                  | reset_n_IBUF_inst/O                                   |                2 |              4 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/len_of_num_o[2]_i_1__2_n_0                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_16             |                2 |              4 |         2.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[1][0]                                    | reset_n_IBUF_inst/O                                   |                3 |              5 |         1.67 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[0]_1[0]                                  | reset_n_IBUF_inst/O                                   |                1 |              5 |         5.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/E[0]                                                             | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |              5 |         2.50 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_17[0]          |                4 |              5 |         1.25 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/rx_data_valid_reg_1[0]                                                   | reset_n_IBUF_inst/O                                   |                4 |              5 |         1.25 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/mode_reg[0][0]                                                   | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              5 |         5.00 |
+|  u_top_0/u_rom_array/clk[2]             |                                                                                       |                                                       |                3 |              5 |         1.67 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/E[0]                                                            | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |              5 |         2.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/db_level[5]_i_1_n_0                                                           | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                1 |              6 |         6.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/rst_nr2_reg_0                                                 |                                                       |                5 |              7 |         1.40 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[2][0]                                    | reset_n_IBUF_inst/O                                   |                1 |              8 |         8.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/FSM_sequential_state_mode_1_reg[2]_0[0]                                  | reset_n_IBUF_inst/O                                   |                3 |              8 |         2.67 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/index_mode_1_reg[1]                                                      | reset_n_IBUF_inst/O                                   |                1 |              8 |         8.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/index_mode_1_reg[0]                                                      | reset_n_IBUF_inst/O                                   |                1 |              8 |         8.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/index_mode_3_reg[0]                                                      | reset_n_IBUF_inst/O                                   |                2 |              8 |         4.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/index_mode_3_reg[1]                                                      | reset_n_IBUF_inst/O                                   |                2 |              8 |         4.00 |
+|  u_clk_1/inst/clk_10                    | uart_tx_inst/tx_data_latch0                                                           | reset_n_IBUF_inst/O                                   |                1 |              8 |         8.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_peak/cnt                                                         | u_top_0/u_sync_async_reset/rst_nr2_reg_14             |                2 |              8 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/finish_reg_6[0]                                                     | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                4 |              8 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/finish                                                              | reset_n_IBUF_inst/O                                   |                3 |              8 |         2.67 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/rx_data_valid01_out                                                      | reset_n_IBUF_inst/O                                   |                4 |              8 |         2.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/E[0]                                                                     | reset_n_IBUF_inst/O                                   |                2 |              8 |         4.00 |
+|  u_clk_1/inst/clk_10                    | uart_tx_inst/send_cnt_reg[0][0]                                                       | reset_n_IBUF_inst/O                                   |                3 |              8 |         2.67 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/E[1]                                                                     | reset_n_IBUF_inst/O                                   |                2 |              8 |         4.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/buffer_2_uart_addra_index_reg[0]                                         | reset_n_IBUF_inst/O                                   |                3 |              8 |         2.67 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/buffer_1_uart_addra_index_reg[0]                                         | reset_n_IBUF_inst/O                                   |                3 |              8 |         2.67 |
+|  u_top_0/fir_ram_1_addrb_reg[8]_i_2_n_0 |                                                                                       | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                4 |              9 |         2.25 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_minmax_16bit_signed/addra[8]_i_1__6_n_0                                     | u_top_0/u_sync_async_reset/rst_nr2_reg_18[0]          |                3 |              9 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/state[1]_i_3__4_n_0                                                 | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                3 |              9 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/addra[8]_i_1__5_n_0                                                 | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                3 |              9 |         3.00 |
+|  u_clk_1/inst/clk_10                    | uart_rx_inst/buffer_0_uart_addra_index_reg[0]                                         | reset_n_IBUF_inst/O                                   |                3 |              9 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_minmax_16bit_signed/addrb[8]_i_1__7_n_0                                     | u_top_0/u_sync_async_reset/rst_nr2_reg_18[0]          |                4 |              9 |         2.25 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/addrb[8]_i_1__6_n_0                                                 | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                5 |              9 |         1.80 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/max_index[9]_i_1_n_0                                            | u_top_0/u_sync_async_reset/rst_nr2_reg_17[0]          |                2 |             10 |         5.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/index_cnt                                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_17[0]          |                3 |             10 |         3.33 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/offset_num_cnt[11]_i_1__0_n_0                                   | u_top_0/u_sync_async_reset/corr_rst_n_crl_reg[0]      |                8 |             12 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_void_conv/len_of_num_cnt[11]_i_1__2_n_0                               | u_top_0/u_sync_async_reset/rst_nr2_reg_55             |                4 |             12 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/sel                                                              | u_top_0/u_sync_async_reset/conv_rst_n_crl_reg[0]      |                2 |             12 |         6.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/peak_len[11]_i_1_n_0                               | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                3 |             12 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/len_of_num_cnt[11]_i_1_n_0                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                4 |             12 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/new_offset_num_cnt[11]_i_1__0_n_0                                | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                5 |             12 |         2.40 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/offset_num_cnt[11]_i_1_n_0                                       | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                4 |             12 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/last_reg_1[0]                                      | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |             12 |         6.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/E[0]                                                                | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                3 |             12 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/CEA2                                                          | u_top_0/u_sync_async_reset/RSTA                       |                3 |             12 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/CEB2                                                            | u_top_0/u_sync_async_reset/corr_rst_n_crl_reg[0]      |                6 |             12 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/len_of_num_cnt[11]_i_1__1_n_0                                 | u_top_0/u_sync_async_reset/RSTA                       |                4 |             12 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/CEB2_1                                                           | u_top_0/u_sync_async_reset/conv_rst_n_crl_reg[0]      |                2 |             12 |         6.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_void_conv/CEA2                                                        | u_top_0/u_sync_async_reset/rst_nr2_reg_55             |                3 |             12 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_void_conv/out_address_o[12]_i_2__2_n_0                                | u_top_0/u_sync_async_reset/void_conv_rst_n_crl_reg[0] |                4 |             13 |         3.25 |
+|  u_clk_1/inst/clk_10                    | u_top_0/average_len[8]_i_1_n_0                                                        | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                4 |             13 |         3.25 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/u_PE_array/u_PE_0/mac_gen[4].u_mac/FSM_sequential_state_reg[0] | u_top_0/u_sync_async_reset/RSTB                       |                8 |             13 |         1.62 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/addra[12]_i_1__1_n_0                               | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                5 |             13 |         2.60 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_peak/addra[12]_i_1__0_n_0                                        | u_top_0/u_sync_async_reset/rst_nr2_reg_14             |                5 |             13 |         2.60 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/ABR_state_reg[4][0]                                            | u_top_0/u_sync_async_reset/conv_1d_rst_n_crl_reg[0]   |                5 |             13 |         2.60 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_relu/addra[12]_i_1_n_0                                                | u_top_0/u_sync_async_reset/rst_nr2_reg_13[0]          |                7 |             13 |         1.86 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/data_channel_cnt[11]_i_1__0_n_0                               | u_top_0/u_sync_async_reset/RSTA                       |                4 |             13 |         3.25 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/out_address_o[12]_i_1__2_n_0                                     | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |                6 |             13 |         2.17 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/out_address_o[12]_i_2__0_n_0                                     | u_top_0/u_ABR/u_conv/out_address_o[12]_i_1_n_0        |                6 |             13 |         2.17 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_peak/addrb[13]_i_1__0_n_0                                        | u_top_0/u_sync_async_reset/rst_nr2_reg_14             |                6 |             14 |         2.33 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Peak_choice/addrb[13]_i_1__3_n_0                                      | u_top_0/u_sync_async_reset/rst_nr2_reg_15[0]          |                4 |             14 |         3.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/addrb[13]_i_1__1_n_0                               | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                5 |             14 |         2.80 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_sigmoid/addrb[13]_i_1__2_n_0                                          | u_top_0/u_sync_async_reset/SR[0]                      |                4 |             14 |         3.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_relu/addrb[13]_i_1_n_0                                                | u_top_0/u_sync_async_reset/rst_nr2_reg_13[0]          |                5 |             14 |         2.80 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_max_pooling/addrb[13]_i_1__4_n_0                                      | u_top_0/u_sync_async_reset/rst_nr2_reg_0              |                6 |             14 |         2.33 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_sigmoid/addra[13]_i_1_n_0                                             | u_top_0/u_sync_async_reset/SR[0]                      |                5 |             14 |         2.80 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_upsample/addra[13]_i_1__1_n_0                                         | u_top_0/u_sync_async_reset/upsample_rst_n_crl_reg[0]  |                5 |             14 |         2.80 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_upsample/addrb[13]_i_1__5_n_0                                         | u_top_0/u_sync_async_reset/upsample_rst_n_crl_reg[0]  |                5 |             14 |         2.80 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_peak/dina[15]_i_1_n_0                                            | u_top_0/u_sync_async_reset/rst_nr2_reg_14             |                5 |             15 |         3.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/dina[15]_i_1__0_n_0                                | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                6 |             15 |         2.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/max_pooling_en                                                                | u_top_0/u_sync_async_reset/rst_nr2_reg_0              |                5 |             16 |         3.20 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/dina_rom_ram_array[15]_i_1_n_0                                 | u_top_0/u_sync_async_reset/RSTB                       |                8 |             16 |         2.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/min_data[15]_i_1_n_0                                                | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                4 |             16 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/max_data[15]_i_1_n_0                                                | u_top_0/u_sync_async_reset/average_rst_n_crl_reg[0]   |                5 |             16 |         3.20 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Peak_choice/last_diff_3                                               | u_top_0/u_sync_async_reset/rst_nr2_reg_15[0]          |                5 |             16 |         3.20 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Find_Local_maximum/doutb_before                                       | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                2 |             16 |         8.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/fir_index0                                                     | u_top_0/u_sync_async_reset/RSTB                       |                7 |             17 |         2.43 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Peak_choice/last_diff_2                                               | u_top_0/u_sync_async_reset/rst_nr2_reg_15[0]          |                7 |             17 |         2.43 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Peak_choice/last_diff_1                                               | u_top_0/u_sync_async_reset/rst_nr2_reg_15[0]          |                7 |             17 |         2.43 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/corr_average_en_reg_0[0]                                            | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                6 |             18 |         3.00 |
+|  u_clk_1/inst/clk_10                    |                                                                                       |                                                       |               14 |             21 |         1.50 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_Peak_choice/E[0]                                                      | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |                5 |             24 |         4.80 |
+|  fir_en_reg_n_0_BUFG                    |                                                                                       | u_top_0/u_sync_async_reset/AR[0]                      |                7 |             26 |         3.71 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv_1d/addra[1][13]_i_1__0_n_0                                       | u_top_0/u_sync_async_reset/RSTA                       |                9 |             28 |         3.11 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_FIR_filter/addra[1][13]_i_1_n_0                                             | u_top_0/u_sync_async_reset/rst_nr2_reg_12             |               12 |             28 |         2.33 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/addra[1][13]_i_1__4_n_0                                         | u_top_0/u_sync_async_reset/corr_rst_n_crl_reg[0]      |               13 |             28 |         2.15 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_max_pooling/start2_out                                                | u_top_0/u_sync_async_reset/rst_nr2_reg_0              |               17 |             31 |         1.82 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/corr_data[31]_i_1_n_0                                          | u_top_0/u_sync_async_reset/RSTB                       |                9 |             32 |         3.56 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/E[0]                                                           | u_top_0/u_sync_async_reset/RSTB                       |                8 |             32 |         4.00 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_AERP/u_corr/corr_data_max                                                   | u_top_0/u_sync_async_reset/rst_nr2_reg_17[0]          |                3 |             32 |        10.67 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_average/finish                                                              | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |               10 |             32 |         3.20 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/len_of_num_cnt[11]_i_1__3_n_0                                    | u_top_0/u_sync_async_reset/rst_nr2_reg_16             |               15 |             40 |         2.67 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_PE_control_0/addrb_rom_ram_array_data[13]_i_1_n_0                           | u_top_0/u_sync_async_reset/RSTB                       |               17 |             42 |         2.47 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_conv/p_0_in                                                           | u_top_0/u_sync_async_reset/conv_rst_n_crl_reg[0]      |               10 |             42 |         4.20 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ABR/u_void_conv/p_0_in                                                      | u_top_0/u_sync_async_reset/rst_nr2_reg_55             |               14 |             43 |         3.07 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/last_dft[64]_i_1_n_0                                             | u_top_0/u_sync_async_reset/rst_nr2_reg_16             |                9 |             65 |         7.22 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/dft_assr_num_reg[0][0]                                           | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |               12 |             65 |         5.42 |
+|  u_clk_1/inst/clk_10                    | u_top_0/u_ASSR/u_DFT/dft_assr_num_reg[1][0]                                           | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |               10 |             65 |         6.50 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | u_top_0/u_sync_async_reset/PE_control_0_rst_n         |               47 |             67 |         1.43 |
+|  u_clk_1/inst/clk_10                    |                                                                                       | reset_n_IBUF_inst/O                                   |               33 |             70 |         2.12 |
++-----------------------------------------+---------------------------------------------------------------------------------------+-------------------------------------------------------+------------------+----------------+--------------+
+
+

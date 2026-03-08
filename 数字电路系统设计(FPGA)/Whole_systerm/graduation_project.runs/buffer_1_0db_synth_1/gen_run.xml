@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="buffer_1_0db_synth_1" LaunchPart="xczu9eg-ffvb1156-2-i" LaunchTime="1741949432">
+  <File Type="PA-TCL" Name="buffer_1_0db.tcl"/>
+  <File Type="REPORTS-TCL" Name="buffer_1_0db_reports.tcl"/>
+  <File Type="RDS-RDS" Name="buffer_1_0db.vds"/>
+  <File Type="RDS-UTIL" Name="buffer_1_0db_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="buffer_1_0db_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="buffer_1_0db.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/buffer_1_0db">
+    <File Path="$PSRCDIR/sources_1/ip/buffer_1_0db/buffer_1_0db.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="buffer_1_0db"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/buffer_1_0db">
+    <File Path="$PSRCDIR/sources_1/ip/buffer_1_0db/buffer_1_0db.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="buffer_1_0db"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

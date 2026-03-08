@@ -1,0 +1,2 @@
+ila_average.v,verilog,xil_defaultlib,../../../../graduation_project.srcs/sources_1/ip/ila_average/sim/ila_average.v,incdir="../../../../graduation_project.srcs/sources_1/ip/ila_average/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

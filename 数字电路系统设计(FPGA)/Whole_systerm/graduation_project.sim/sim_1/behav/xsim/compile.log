@@ -1,0 +1,100 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/ila_average/sim/ila_average.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ila_average
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/activation_ram/sim/activation_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module activation_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_ram_2/sim/fir_ram_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_ram_2
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_ram_1/sim/fir_ram_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_ram_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_ram_0/sim/fir_ram_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_ram_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/average_ram_2/sim/average_ram_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module average_ram_2
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/average_ram_1/sim/average_ram_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module average_ram_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/average_ram/sim/average_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module average_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/dft_44hz/sim/dft_44hz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dft_44hz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/dft_42hz/sim/dft_42hz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dft_42hz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/dft_40hz/sim/dft_40hz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dft_40hz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/dft_38hz/sim/dft_38hz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dft_38hz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/dft_36hz/sim/dft_36hz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dft_36hz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_42/sim/fir_42.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_42
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_40/sim/fir_40.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_40
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_38/sim/fir_38.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_38
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/rom_abr_fir_bd/sim/rom_abr_fir_bd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/fir_abr_pre/sim/fir_abr_pre.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_abr_pre
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/rom_weight_1/sim/rom_weight.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom_weight
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/U_NET_DATA/sim/U_NET_DATA.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module U_NET_DATA
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/ip/rom_488_test/sim/rom_488_test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom_488_test
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/ABR.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ABR
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/AERP.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AERP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/ASSR.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ASSR
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/DFT.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DFT
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/FIR_filter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FIR_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Find_Local_maximum.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Find_Local_maximum
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Find_peak.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Find_peak
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PE_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE_control_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PE_control_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Peak_choice.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Peak_choice
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/average.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module average
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/conv.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/conv_1d.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_1d
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/corr.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module corr
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/mac.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mac
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/max_pooling.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module max_pooling
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/minmax_16bit_signed.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module minmax_16bit_signed
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/output_io.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module output_io
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/relu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module relu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/rom_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/self_check.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module self_check
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/sigmoid.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sigmoid
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/sync_async_reset.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_async_reset
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/top_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/upsample.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module upsample
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/void_conv.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module void_conv
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sim_1/new/top_0_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_0_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

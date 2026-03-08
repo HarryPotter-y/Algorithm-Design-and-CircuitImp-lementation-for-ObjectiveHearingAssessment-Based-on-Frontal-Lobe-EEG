@@ -1,0 +1,2 @@
+buffer_1_0db.v,verilog,xil_defaultlib,../../../../graduation_project.srcs/sources_1/ip/buffer_1_0db/sim/buffer_1_0db.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

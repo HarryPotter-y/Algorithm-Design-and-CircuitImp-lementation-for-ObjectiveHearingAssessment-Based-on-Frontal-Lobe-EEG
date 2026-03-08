@@ -1,0 +1,1 @@
+-wto "ca5ee578fc694549b523364b70730ec7" --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "secureip" --snapshot "top_with_test_tb_func_synth" "xil_defaultlib.top_with_test_tb" "xil_defaultlib.glbl" -log "elaborate.log" 

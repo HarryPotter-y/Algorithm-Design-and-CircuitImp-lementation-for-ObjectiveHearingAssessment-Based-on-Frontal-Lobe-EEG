@@ -1,0 +1,278 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.sim/sim_1/impl/func/xsim/top_0_tb_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ABR
+INFO: [VRFC 10-311] analyzing module AERP
+INFO: [VRFC 10-311] analyzing module ASSR
+INFO: [VRFC 10-311] analyzing module DFT
+INFO: [VRFC 10-311] analyzing module FIR_filter
+INFO: [VRFC 10-311] analyzing module Find_Local_maximum
+INFO: [VRFC 10-311] analyzing module Find_peak
+INFO: [VRFC 10-311] analyzing module PE
+INFO: [VRFC 10-311] analyzing module PE_array
+INFO: [VRFC 10-311] analyzing module PE_control_0
+INFO: [VRFC 10-311] analyzing module Peak_choice
+INFO: [VRFC 10-311] analyzing module activation_ram
+INFO: [VRFC 10-311] analyzing module average
+INFO: [VRFC 10-311] analyzing module average_ram
+INFO: [VRFC 10-311] analyzing module average_ram_1
+INFO: [VRFC 10-311] analyzing module average_ram_2
+INFO: [VRFC 10-311] analyzing module buffer_0_uart
+INFO: [VRFC 10-311] analyzing module buffer_1_uart
+INFO: [VRFC 10-311] analyzing module buffer_2_uart
+INFO: [VRFC 10-311] analyzing module clk_1
+INFO: [VRFC 10-311] analyzing module clk_1_clk_1_clk_wiz
+INFO: [VRFC 10-311] analyzing module conv
+INFO: [VRFC 10-311] analyzing module conv_1d
+INFO: [VRFC 10-311] analyzing module corr
+INFO: [VRFC 10-311] analyzing module dft_36hz
+INFO: [VRFC 10-311] analyzing module dft_38hz
+INFO: [VRFC 10-311] analyzing module dft_40hz
+INFO: [VRFC 10-311] analyzing module dft_42hz
+INFO: [VRFC 10-311] analyzing module dft_44hz
+INFO: [VRFC 10-311] analyzing module fir_38
+INFO: [VRFC 10-311] analyzing module fir_40
+INFO: [VRFC 10-311] analyzing module fir_42
+INFO: [VRFC 10-311] analyzing module fir_abr_pre
+INFO: [VRFC 10-311] analyzing module fir_ram_0
+INFO: [VRFC 10-311] analyzing module fir_ram_1
+INFO: [VRFC 10-311] analyzing module fir_ram_2
+INFO: [VRFC 10-311] analyzing module mac
+INFO: [VRFC 10-311] analyzing module mac_0
+INFO: [VRFC 10-311] analyzing module mac_1
+INFO: [VRFC 10-311] analyzing module mac_2
+INFO: [VRFC 10-311] analyzing module mac_3
+INFO: [VRFC 10-311] analyzing module max_pooling
+INFO: [VRFC 10-311] analyzing module minmax_16bit_signed
+INFO: [VRFC 10-311] analyzing module relu
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd
+INFO: [VRFC 10-311] analyzing module rom_array
+INFO: [VRFC 10-311] analyzing module rom_weight
+INFO: [VRFC 10-311] analyzing module self_check
+INFO: [VRFC 10-311] analyzing module sigmoid
+INFO: [VRFC 10-311] analyzing module sync_async_reset
+INFO: [VRFC 10-311] analyzing module top_0
+INFO: [VRFC 10-311] analyzing module top_with_test
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-311] analyzing module upsample
+INFO: [VRFC 10-311] analyzing module void_conv
+INFO: [VRFC 10-311] analyzing module activation_ram_bindec
+INFO: [VRFC 10-311] analyzing module activation_ram_bindec_0
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_mux__parameterized0
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_prim_width__parameterized0
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_prim_width__parameterized1
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_prim_wrapper__parameterized0
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_prim_wrapper__parameterized1
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module activation_ram_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module average_ram_1_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module average_ram_1_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module average_ram_1_blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module average_ram_1_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module average_ram_1_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module average_ram_1_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module average_ram_2__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module average_ram_2__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module average_ram_2__blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module average_ram_2__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module average_ram_2__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module average_ram_2__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module average_ram_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module average_ram_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module average_ram_blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module average_ram_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module average_ram_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module average_ram_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module buffer_0_uart_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module buffer_0_uart_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module buffer_0_uart_blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module buffer_0_uart_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module buffer_0_uart_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module buffer_0_uart_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module buffer_1_uart__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module buffer_1_uart__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module buffer_1_uart__blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module buffer_1_uart__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module buffer_1_uart__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module buffer_1_uart__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module buffer_2_uart__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module buffer_2_uart__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module buffer_2_uart__blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module buffer_2_uart__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module buffer_2_uart__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module buffer_2_uart__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module dft_36hz_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module dft_36hz_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module dft_36hz_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module dft_36hz_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module dft_36hz_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module dft_36hz_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module dft_38hz_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module dft_38hz_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module dft_38hz_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module dft_38hz_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module dft_38hz_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module dft_38hz_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module dft_40hz_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module dft_40hz_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module dft_40hz_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module dft_40hz_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module dft_40hz_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module dft_40hz_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module dft_42hz_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module dft_42hz_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module dft_42hz_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module dft_42hz_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module dft_42hz_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module dft_42hz_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module dft_44hz_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module dft_44hz_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module dft_44hz_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module dft_44hz_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module dft_44hz_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module dft_44hz_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_38_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_38_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_38_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module fir_38_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_38_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_38_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_40_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_40_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_40_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module fir_40_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_40_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_40_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_42_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_42_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_42_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module fir_42_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_42_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_42_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_abr_pre_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_abr_pre_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_abr_pre_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module fir_abr_pre_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_abr_pre_blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_abr_pre_blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_ram_0__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_ram_0__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_ram_0__blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module fir_ram_0__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_ram_0__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_ram_0__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_ram_1__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_ram_1__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_ram_1__blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module fir_ram_1__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_ram_1__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_ram_1__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module fir_ram_2__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module fir_ram_2__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module fir_ram_2__blk_mem_gen_prim_wrapper
+INFO: [VRFC 10-311] analyzing module fir_ram_2__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module fir_ram_2__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module fir_ram_2__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd__blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module rom_abr_fir_bd__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_mux
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_prim_width__parameterized0
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_prim_width__parameterized1
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_prim_wrapper_init__parameterized0
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_prim_wrapper_init__parameterized1
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_v8_4_4
+INFO: [VRFC 10-311] analyzing module rom_weight__blk_mem_gen_v8_4_4_synth
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/ABR.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ABR
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ABR' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/ABR.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/AERP.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AERP
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'AERP' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/AERP.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/ASSR.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ASSR
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ASSR' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/ASSR.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/DFT.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DFT
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'DFT' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/DFT.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/FIR_filter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FIR_filter
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'FIR_filter' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/FIR_filter.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Find_Local_maximum.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Find_Local_maximum
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Find_Local_maximum' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Find_Local_maximum.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Find_peak.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Find_peak
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Find_peak' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Find_peak.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PE
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'PE' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PE_array
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'PE_array' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE_array.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE_control_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PE_control_0
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'PE_control_0' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/PE_control_0.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Peak_choice.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Peak_choice
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Peak_choice' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/Peak_choice.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/average.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module average
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'average' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/average.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/conv.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'conv' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/conv.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/conv_1d.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_1d
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'conv_1d' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/conv_1d.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/corr.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module corr
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'corr' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/corr.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/mac.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mac
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'mac' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/mac.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/max_pooling.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module max_pooling
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'max_pooling' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/max_pooling.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/minmax_16bit_signed.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module minmax_16bit_signed
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'minmax_16bit_signed' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/minmax_16bit_signed.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/output_io.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module output_io
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/relu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module relu
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'relu' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/relu.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/rom_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom_array
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'rom_array' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/rom_array.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/self_check.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module self_check
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'self_check' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/self_check.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/sigmoid.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sigmoid
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'sigmoid' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/sigmoid.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/sync_async_reset.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_async_reset
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'sync_async_reset' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/sync_async_reset.sv:24]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/top_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_0
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'top_0' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/top_0.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/upsample.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module upsample
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'upsample' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/upsample.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/void_conv.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module void_conv
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'void_conv' [D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sources_1/new/void_conv.sv:23]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/verilog/code_2020_1/graduation_project_2/graduation_project.srcs/sim_1/new/top_0_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_0_tb

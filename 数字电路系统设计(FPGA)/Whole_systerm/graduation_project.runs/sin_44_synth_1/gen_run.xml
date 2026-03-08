@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="sin_44_synth_1" LaunchPart="xczu9eg-ffvb1156-2-i" LaunchTime="1736072526">
+  <File Type="PA-TCL" Name="sin_44.tcl"/>
+  <File Type="REPORTS-TCL" Name="sin_44_reports.tcl"/>
+  <File Type="RDS-RDS" Name="sin_44.vds"/>
+  <File Type="RDS-UTIL" Name="sin_44_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="sin_44_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="sin_44.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/sin_44">
+    <File Path="$PSRCDIR/sources_1/ip/sin_44/sin_44.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="sin_44"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/sin_44">
+    <File Path="$PSRCDIR/sources_1/ip/sin_44/sin_44.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="sin_44"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sun Jan  5 18:22:16 2025
+# Process ID: 27952
+# Current directory: D:/verilog/code_2020_1/graduation_project/graduation_project.runs/sin_44_synth_1
+# Command line: vivado.exe -log sin_44.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source sin_44.tcl
+# Log file: D:/verilog/code_2020_1/graduation_project/graduation_project.runs/sin_44_synth_1/sin_44.vds
+# Journal file: D:/verilog/code_2020_1/graduation_project/graduation_project.runs/sin_44_synth_1\vivado.jou
+#-----------------------------------------------------------
+source sin_44.tcl -notrace

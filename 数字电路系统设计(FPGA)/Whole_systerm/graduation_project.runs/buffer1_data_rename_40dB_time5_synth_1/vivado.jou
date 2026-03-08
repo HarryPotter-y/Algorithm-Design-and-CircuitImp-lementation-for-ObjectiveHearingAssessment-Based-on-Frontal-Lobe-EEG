@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Fri Mar 14 19:57:06 2025
+# Process ID: 27552
+# Current directory: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/buffer1_data_rename_40dB_time5_synth_1
+# Command line: vivado.exe -log buffer1_data_rename_40dB_time5.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source buffer1_data_rename_40dB_time5.tcl
+# Log file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/buffer1_data_rename_40dB_time5_synth_1/buffer1_data_rename_40dB_time5.vds
+# Journal file: D:/verilog/code_2020_1/graduation_project_1/graduation_project.runs/buffer1_data_rename_40dB_time5_synth_1\vivado.jou
+#-----------------------------------------------------------
+source buffer1_data_rename_40dB_time5.tcl -notrace

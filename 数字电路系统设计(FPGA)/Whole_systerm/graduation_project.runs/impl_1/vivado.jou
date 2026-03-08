@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Thu May  8 18:16:09 2025
+# Process ID: 2740
+# Current directory: D:/verilog/code_2020_1/graduation_project_2/graduation_project.runs/impl_1
+# Command line: vivado.exe -log top_with_test.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_with_test.tcl -notrace
+# Log file: D:/verilog/code_2020_1/graduation_project_2/graduation_project.runs/impl_1/top_with_test.vdi
+# Journal file: D:/verilog/code_2020_1/graduation_project_2/graduation_project.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source top_with_test.tcl -notrace

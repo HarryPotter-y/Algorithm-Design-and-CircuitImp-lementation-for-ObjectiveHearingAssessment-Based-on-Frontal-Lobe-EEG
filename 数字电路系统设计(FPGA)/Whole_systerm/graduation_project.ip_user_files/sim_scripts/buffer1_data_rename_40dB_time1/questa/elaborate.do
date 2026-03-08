@@ -1,0 +1,1 @@
+vopt +acc -l elaborate.log -L xpm -L blk_mem_gen_v8_4_4 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.buffer1_data_rename_40dB_time1 xil_defaultlib.glbl -o buffer1_data_rename_40dB_time1_opt

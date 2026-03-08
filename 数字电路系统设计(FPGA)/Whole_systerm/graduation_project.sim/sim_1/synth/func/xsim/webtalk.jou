@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Tue Jan  7 05:23:35 2025
+# Process ID: 17156
+# Current directory: D:/verilog/code_2020_1/graduation_project/graduation_project.sim/sim_1/synth/func/xsim
+# Command line: wbtcv.exe -mode batch -source D:/verilog/code_2020_1/graduation_project/graduation_project.sim/sim_1/synth/func/xsim/xsim.dir/top_with_test_tb_func_synth/webtalk/xsim_webtalk.tcl -notrace
+# Log file: D:/verilog/code_2020_1/graduation_project/graduation_project.sim/sim_1/synth/func/xsim/webtalk.log
+# Journal file: D:/verilog/code_2020_1/graduation_project/graduation_project.sim/sim_1/synth/func/xsim\webtalk.jou
+#-----------------------------------------------------------
+source D:/verilog/code_2020_1/graduation_project/graduation_project.sim/sim_1/synth/func/xsim/xsim.dir/top_with_test_tb_func_synth/webtalk/xsim_webtalk.tcl -notrace

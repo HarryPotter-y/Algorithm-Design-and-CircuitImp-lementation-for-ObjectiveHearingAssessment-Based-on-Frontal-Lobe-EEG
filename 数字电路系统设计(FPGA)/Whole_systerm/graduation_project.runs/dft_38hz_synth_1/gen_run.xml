@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="dft_38hz_synth_1" LaunchPart="xczu9eg-ffvb1156-2-i" LaunchTime="1742040472">
+  <File Type="PA-TCL" Name="dft_38hz.tcl"/>
+  <File Type="REPORTS-TCL" Name="dft_38hz_reports.tcl"/>
+  <File Type="RDS-RDS" Name="dft_38hz.vds"/>
+  <File Type="RDS-UTIL" Name="dft_38hz_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="dft_38hz_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="dft_38hz.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/dft_38hz">
+    <File Path="$PSRCDIR/sources_1/ip/dft_38hz/dft_38hz.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="dft_38hz"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/dft_38hz">
+    <File Path="$PSRCDIR/sources_1/ip/dft_38hz/dft_38hz.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="dft_38hz"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>
